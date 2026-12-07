@@ -65,6 +65,7 @@ f248942ac7ef166d260e42730195d943fb84a3ee4a6e4f0a31958b19e8f7da84
 3. Si Android lo pide, permite la instalación desde ese navegador. Solo es necesario para este archivo.
 4. Abre el archivo descargado y toca **Instalar**.
 5. Abre ACTIVA e inicia sesión o crea tu cuenta.
+6. LINK DIRECTO DE APK https://github.com/marbrc/ACTIVA.APP/releases/download/v1.0.1/ACTIVA-v1.0.1.apk
 
 ### Comprobar que el archivo no fue modificado (opcional)
 
